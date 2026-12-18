@@ -1,7 +1,7 @@
 <h1>Hi, I'm Tamur!</h1>
 
 <p>
-IT graduate from Rutgers University. Security-focused and hands-on. 
+IT professional from Rutgers University. Security-focused and hands-on. 
 I build labs to learn by doing. 
 From deploying Azure honeypots and analyzing live attack traffic to setting up Active Directory environments for attack/defense practice, I prefer real experience over theory. 
 CompTIA Security+ certified, and always building something new.
