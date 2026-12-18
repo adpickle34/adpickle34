@@ -5,7 +5,7 @@ IT graduate from Rutgers University. Security-focused and hands-on.
 I build labs to learn by doing. 
 From deploying Azure honeypots and analyzing live attack traffic to setting up Active Directory environments for attack/defense practice, I prefer real experience over theory. 
 CompTIA Security+ certified, and always building something new.
-Currently building toward Forward Deployed Engineer / AI Engineer roles — agentic AI systems, eval harnesses, production LLM apps — with the security labs behind them as hands-on evidence.
+Currently building toward Forward Deployed Engineer / AI Engineer roles 
 
 Current focus: agentic AI · FDE / AI Engineer roles · Cloud
 
