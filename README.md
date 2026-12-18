@@ -6,8 +6,9 @@ I build labs to learn by doing.
 From deploying Azure honeypots and analyzing live attack traffic to setting up Active Directory environments for attack/defense practice, I prefer real experience over theory. 
 Currently pursuing entry-level SOC, cloud security, and vulnerability management roles. CompTIA Security+ certified and always building something new.
 
-Current focus: Threat detection, SIEM, and cloud security
+Current focus: cloud security
 
+ Open to opportunities — let's connect. 
 
 <h2>🧰 Tools:</h2>
 
@@ -95,7 +96,6 @@ Current focus: Threat detection, SIEM, and cloud security
     <img src="https://img.shields.io/badge/-Qualys-0072C6?&style=for-the-badge&logo=qualys&logoColor=white" />
 </div> 
  
- Open to opportunities — let's connect. 
  </p>
 
  
