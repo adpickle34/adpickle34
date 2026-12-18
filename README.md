@@ -23,6 +23,8 @@ Currently building toward Forward Deployed Engineer / AI Engineer roles
 
    -  [Agentic AI SOC Analyst / Threat Hunter](https://github.com/adpickle34/Agentic_AI_SOC_Analyst_Threat_Hunter)
    -  [Agentic AI for Vulnerability Management](https://github.com/adpickle34/Agentic_AI_Vulnerability_Management)
+   -  [Agentic AI SOC Analyst for Azure](https://github.com/adpickle34/Agentic-AI-SOC-Analyst-for-Azure)
+   -  [SecureArch — AI Security Architect Assistant](https://github.com/adpickle34/ai-security-architect-assistant)
  
 
 <h2>👨‍💻 Cybersecurity/Cloud Projects:</h2>
@@ -35,7 +37,20 @@ Currently building toward Forward Deployed Engineer / AI Engineer roles
   - [Incident Response: Phishing via Fake Software Update](https://github.com/adpickle34/Phishing-Software-Update)
   - [Vulnerability Management Lab](https://github.com/adpickle34/Vulnerability-Management-Lab-with-Tenable)
   - [Active Directory Home Lab](https://github.com/adpickle34/ad-homelab)
+  - [Identity & Access Management](https://github.com/adpickle34/identity-access-management)
+  - [Automated STIG Remediation (PowerShell)](https://github.com/adpickle34/Automated-STIG-Remediation-Using-PowerShell)
 
+
+<h2>🔧 IT Automation:</h2>
+
+  -  [Windows Server AD Automation](https://github.com/adpickle34/Windows-Server-AD-Automation)
+  -  [Ubuntu Server Automation](https://github.com/adpickle34/Ubuntu-Server-Automation)
+  -  [Python Automation Scripts](https://github.com/adpickle34/Python-Automation-Scripts)
+
+<h2>💼 Ventures:</h2>
+
+  -  [FitLife](https://github.com/adpickle34/FitLife) — AI fitness coach app (Flutter + Supabase) powering my coaching business
+  -  [E-Commerce Full-Stack Design](https://github.com/adpickle34/E-Commerce-Fullstack-Design) — full-stack e-commerce prototype (React + Node + Supabase)
 
 <h2>Rutgers University </h2>
 
