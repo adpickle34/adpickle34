@@ -9,33 +9,6 @@ Currently pursuing entry-level SOC, cloud security, and vulnerability management
 Current focus: Threat detection, SIEM, and cloud security
 
 
-Tools: Azure, Microsoft Sentinel, Wireshark, Active Directory
- 
- 
- Open to opportunities — let's connect. 
- </p>
-
- 
-## Certifications
-
-[![CompTIA Security+](https://images.credly.com/size/110x110/images/80d8a06a-c384-42bf-ad36-db81bce5adce/blob)](https://www.credly.com/badges/bbac8d46-7a50-496a-8de6-145a93bcd719)
-
-<h2>👨‍💻 Cybersecurity/Cloud Projects:</h2>
-
-  -  [How to Create a Website With Cloud Storage](https://github.com/adpickle34/azure-static-website-sop) 
-  -  [Splunk SIEM & Log Analysis](https://github.com/adpickle34/splunk-siem-homelab)
-  -  [Cyber Home Lab (Azure Honey pot)](https://github.com/adpickle34/Cyber-Home-Lab-Azure-Honey-pot)
-  - [NIST Compliance](https://github.com/adpickle34/NIST-Compliance).
-  - [Incident Response: Phishing via Fake Software Update](https://github.com/adpickle34/Phishing-Software-Update)
-  - [Vulnerability Management Lab](https://github.com/adpickle34/Vulnerability-Management-Lab-with-Tenable)
-  - [Active Directory Home Lab](https://github.com/adpickle34/ad-homelab)
-
-
-<h2>Rutgers University </h2>
-
-- Major: INFORMATION TECHNOLOGY AND INFORMATICS
-- Minor: DIGITAL COMMUNICATION, INFORMATION, AND MEDIA
-  
 <h2>🧰 Tools:</h2>
 
 ### Agentic AI
@@ -120,7 +93,33 @@ Tools: Azure, Microsoft Sentinel, Wireshark, Active Directory
 <div>
     <img src="https://img.shields.io/badge/-Tenable-3E4D88?&style=for-the-badge&logo=Tenable&logoColor=white" />
     <img src="https://img.shields.io/badge/-Qualys-0072C6?&style=for-the-badge&logo=qualys&logoColor=white" />
-</div>
+</div> 
+ 
+ Open to opportunities — let's connect. 
+ </p>
+
+ 
+## Certifications
+
+[![CompTIA Security+](https://images.credly.com/size/110x110/images/80d8a06a-c384-42bf-ad36-db81bce5adce/blob)](https://www.credly.com/badges/bbac8d46-7a50-496a-8de6-145a93bcd719)
+
+<h2>👨‍💻 Cybersecurity/Cloud Projects:</h2>
+
+  -  [How to Create a Website With Cloud Storage](https://github.com/adpickle34/azure-static-website-sop) 
+  -  [Splunk SIEM & Log Analysis](https://github.com/adpickle34/splunk-siem-homelab)
+  -  [Cyber Home Lab (Azure Honey pot)](https://github.com/adpickle34/Cyber-Home-Lab-Azure-Honey-pot)
+  - [NIST Compliance](https://github.com/adpickle34/NIST-Compliance).
+  - [Incident Response: Phishing via Fake Software Update](https://github.com/adpickle34/Phishing-Software-Update)
+  - [Vulnerability Management Lab](https://github.com/adpickle34/Vulnerability-Management-Lab-with-Tenable)
+  - [Active Directory Home Lab](https://github.com/adpickle34/ad-homelab)
+
+
+<h2>Rutgers University </h2>
+
+- Major: INFORMATION TECHNOLOGY AND INFORMATICS
+- Minor: DIGITAL COMMUNICATION, INFORMATION, AND MEDIA
+  
+
 
 <h2> 🤳 Connect with me:</h2>
 
