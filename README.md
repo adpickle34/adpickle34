@@ -21,6 +21,7 @@ Currently building toward Forward Deployed Engineer / AI Engineer roles
 <h2>🤖 AI / Agentic Projects:</h2>
 
 
+   -  [Agentic AI SOC Analyst / Threat Hunter](https://github.com/adpickle34/Agentic_AI_SOC_Analyst_Threat_Hunter)
    -  [Agentic AI for Vulnerability Management](https://github.com/adpickle34/Agentic_AI_Vulnerability_Management)
  
 
