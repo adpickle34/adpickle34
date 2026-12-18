@@ -4,9 +4,10 @@
 IT graduate from Rutgers University. Security-focused and hands-on. 
 I build labs to learn by doing. 
 From deploying Azure honeypots and analyzing live attack traffic to setting up Active Directory environments for attack/defense practice, I prefer real experience over theory. 
-Currently pursuing entry-level SOC, cloud security, and vulnerability management roles. CompTIA Security+ certified and always building something new.
+CompTIA Security+ certified, and always building something new.
+Currently building toward Forward Deployed Engineer / AI Engineer roles — agentic AI systems, eval harnesses, production LLM apps — with the security labs behind them as hands-on evidence.
 
-Current focus: cloud security
+Current focus: agentic AI · FDE / AI Engineer roles
 
  Open to opportunities — let's connect. 
 
@@ -17,6 +18,12 @@ Current focus: cloud security
 ## Certifications
 
 [![CompTIA Security+](https://images.credly.com/size/110x110/images/80d8a06a-c384-42bf-ad36-db81bce5adce/blob)](https://www.credly.com/badges/bbac8d46-7a50-496a-8de6-145a93bcd719)
+
+<h2>🤖 AI / Agentic Projects:</h2>
+
+  -  [Agentic Orchestration Framework](https://github.com/adpickle34/agentic-orchestration-framework) — reusable DOE (Directive → Orchestration → Execution) framework for multi-agent workflows on the Claude API
+  -  [Prompt Eval Harness](https://github.com/adpickle34/prompt-eval-harness) — evaluation harness for testing and comparing LLM prompt versions before shipping
+  -  [LLM SaaS Reference](https://github.com/adpickle34/llm-saas-reference) — sanitized reference architecture of a production AI coaching platform (RAG pipeline, LLM integration patterns)
 
 <h2>👨‍💻 Cybersecurity/Cloud Projects:</h2>
 
@@ -124,8 +131,8 @@ Current focus: cloud security
 
 <h2> 🤳 Connect with me:</h2>
 
-[<img align="left" alt="JoshMadakor | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="JoshMadakor | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
+[<img align="left" alt="Tamur Athir | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+[<img align="left" alt="Tamur Athir | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
 
 
 [instagram]: https://www.instagram.com/tja.tamur/
