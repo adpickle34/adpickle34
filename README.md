@@ -23,9 +23,7 @@ Current focus: agentic AI · FDE / AI Engineer roles · Cloud
 
 
    -  [Agentic AI for Vulnerability Management](https://github.com/adpickle34/Agentic_AI_Vulnerability_Management)
-  -  [Agentic Orchestration Framework](https://github.com/adpickle34/agentic-orchestration-framework) — reusable DOE (Directive → Orchestration → Execution) framework for multi-agent workflows on the Claude API
-  -  [Prompt Eval Harness](https://github.com/adpickle34/prompt-eval-harness) — evaluation harness for testing and comparing LLM prompt versions before shipping
-  -  [LLM SaaS Reference](https://github.com/adpickle34/llm-saas-reference) — sanitized reference architecture of a production AI coaching platform (RAG pipeline, LLM integration patterns)
+ 
 
 <h2>👨‍💻 Cybersecurity/Cloud Projects:</h2>
 
