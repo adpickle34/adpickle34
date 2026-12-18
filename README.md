@@ -7,7 +7,6 @@ From deploying Azure honeypots and analyzing live attack traffic to setting up A
 CompTIA Security+ certified, and always building something new.
 Currently building toward Forward Deployed Engineer / AI Engineer roles 
 
-Current focus: agentic AI · FDE / AI Engineer roles · Cloud
 
  Open to opportunities — let's connect. 
 
