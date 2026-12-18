@@ -20,7 +20,7 @@ Current focus: cloud security
 
 <h2>👨‍💻 Cybersecurity/Cloud Projects:</h2>
 
-  -  [Agentic AI for Vulnerability Management (POC)](https://github.com/TrevinoParker7/Agentic_AI_Vulnerability_Management) · [demo video](https://www.youtube.com/watch?v=V9j22JZNSRo)
+  -  [Agentic AI for Vulnerability Management (POC)](https://github.com/adpickle34/Agentic_AI_Vulnerability_Management) · [demo video](https://www.youtube.com/watch?v=V9j22JZNSRo)
   -  [How to Create a Website With Cloud Storage](https://github.com/adpickle34/azure-static-website-sop) 
   -  [Splunk SIEM & Log Analysis](https://github.com/adpickle34/splunk-siem-homelab)
   -  [Cyber Home Lab (Azure Honey pot)](https://github.com/adpickle34/Cyber-Home-Lab-Azure-Honey-pot)
