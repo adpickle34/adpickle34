@@ -27,6 +27,20 @@ Currently building toward Forward Deployed Engineer / AI Engineer roles
    -  [SecureArch — AI Security Architect Assistant](https://github.com/adpickle34/ai-security-architect-assistant)
  
 
+### 🚨 GRC Engineer Projects 🚨
+
+- **[Azure_Security_Hub_Compliance](https://github.com/adpickle34/Azure_Security_Hub_Compliance)**
+- **[GCP Automated Access Review](https://github.com/adpickle34/GCP_Automated_Access_Review)**
+- **[AWS_Automated_Access_Review](https://github.com/adpickle34/AWS_Automated_Access_Review)**
+- **[AWS_Security_Hub_Compliance_Analyzer](https://github.com/adpickle34/AWS_Security_Hub_Compliance_Analyzer)**
+- **[AWS_Security_Hub_To_Excel_Pipeline](https://github.com/adpickle34/AWS_Security_Hub_To_Excel_Pipeline)**
+- **[AWS_Password_Policy_Verification](https://github.com/adpickle34/AWS_Password_Policy_Verification)**
+- **[AWS_Inactive_Key_Rotation_Check](https://github.com/adpickle34/AWS_Inactive_Key_Rotation_Check)**
+- **[AWS_Cloudtrail_Validator](https://github.com/adpickle34/AWS_Cloudtrail_Validator)**
+- **[AWS_Cloud_Encryption_Evidence](https://github.com/adpickle34/AWS_Cloud_Encryption_Evidence)**
+- **[AWS_Least_Privilege_Compliance_Checker](https://github.com/adpickle34/AWS_Least_Privilege_Compliance_Checker)**
+ 
+
 <h2>👨‍💻 Cybersecurity/Cloud Projects:</h2>
 
 
