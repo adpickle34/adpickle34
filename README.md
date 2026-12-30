@@ -63,6 +63,7 @@ Currently building toward Forward Deployed Engineer / AI Engineer roles
 
 <h2>💼 Ventures:</h2>
 
+  -  [Body Cultivation LLC](https://tamur-athir-web.vercel.app/) — 12-Week Blueprint coaching business; live app with Stripe checkout (Next.js + Supabase, private repo)
   -  [FitLife](https://github.com/adpickle34/FitLife) — AI fitness coach app (Flutter + Supabase) powering my coaching business
   -  [E-Commerce Full-Stack Design](https://github.com/adpickle34/E-Commerce-Fullstack-Design) — full-stack e-commerce prototype (React + Node + Supabase)
 
